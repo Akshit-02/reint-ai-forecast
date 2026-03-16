@@ -50,7 +50,7 @@ export default function ForecastChart({ data }: { data: DataPoint[] }) {
             borderRadius: 8,
           }}
           labelStyle={{ color: "#94a3b8", fontSize: 11 }}
-          formatter={(val: number, name: string) => [
+          formatter={(val: any, name: any) => [
             `${val?.toLocaleString()} MW`,
             name === "actual" ? "Actual generation" : "Forecast generation",
           ]}
